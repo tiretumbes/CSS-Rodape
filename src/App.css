@@ -1,0 +1,30 @@
+.footer{
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;  
+  background-color: blanchedalmond;
+
+
+
+  ul{
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    padding: 0;
+    gap: 20px;
+
+    li{
+
+      a{
+      text-decoration: none;
+      color: black
+    }
+
+    }
+
+    
+  
+  }
+}
+
